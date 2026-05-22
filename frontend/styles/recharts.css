@@ -1,0 +1,23 @@
+/* ── Recharts responsive container fix ── */
+.recharts-responsive-container {
+  min-width: 0;
+}
+
+/* ── Make sure recharts text uses our font ── */
+.recharts-text {
+  font-family: 'Inter', sans-serif;
+}
+
+/* ── Recharts tooltip ── */
+.recharts-tooltip-wrapper {
+  outline: none;
+}
+
+.recharts-default-tooltip {
+  background: var(--bg-card) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: 8px !important;
+  font-family: 'Inter', sans-serif !important;
+  font-size: 12px !important;
+  color: var(--text-primary) !important;
+}

@@ -1,0 +1,172 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  /* Natural height — grows with all insight cards */
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.panelTitle {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.titleGlow {
+  color: var(--accent-purple-light);
+  text-shadow: 0 0 12px var(--accent-purple-light);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.badge {
+  font-size: 11px;
+  font-weight: 700;
+  background: rgba(124, 58, 237, 0.15);
+  border: 1px solid var(--accent-purple);
+  color: var(--accent-purple-light);
+  padding: 3px 10px;
+  border-radius: 100px;
+}
+
+.insightList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  /* No overflow-y, no flex:1 — expands to show ALL insights */
+}
+
+.insightCard {
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.04);
+  background: rgba(255,255,255,0.015);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: background 0.2s ease, border-color 0.2s ease;
+  position: relative;
+}
+
+.insightCard:hover {
+  background: rgba(255,255,255,0.03);
+  border-color: rgba(255,255,255,0.08);
+}
+
+.positive {
+  border-left: 3px solid var(--success);
+}
+
+.negative {
+  border-left: 3px solid var(--danger);
+}
+
+.neutral {
+  border-left: 3px solid var(--accent-purple);
+}
+
+/* ── Severity border classes ── */
+.borderCritical {
+  border-left: 3px solid #EF4444 !important;
+}
+
+.borderHealthy {
+  border-left: 3px solid #10B981 !important;
+}
+
+.borderWatch {
+  border-left: 3px solid #F59E0B !important;
+}
+
+.insightTop {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.icon {
+  font-size: 20px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.insightContent {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.insightTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.insightDesc {
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+/* ── Severity Pill Badge ── */
+.severityBadge {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 100px;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.badgeCritical {
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  color: #FCA5A5;
+}
+
+.badgeHealthy {
+  background: rgba(16, 185, 129, 0.15);
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  color: #6EE7B7;
+}
+
+.badgeWatch {
+  background: rgba(245, 158, 11, 0.15);
+  border: 1px solid rgba(245, 158, 11, 0.4);
+  color: #FCD34D;
+}
+
+.readAloudBtn {
+  align-self: flex-start;
+  background: rgba(124, 58, 237, 0.15);
+  border: 1px solid rgba(124, 58, 237, 0.4);
+  color: var(--accent-purple-light);
+  padding: 4px 12px;
+  border-radius: 100px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+.readAloudBtn:hover {
+  background: rgba(124, 58, 237, 0.3);
+  box-shadow: 0 0 10px var(--accent-glow);
+}

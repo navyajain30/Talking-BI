@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+supabase
+pandas
+langchain
+langgraph
+langchain-groq
+groq
+python-dotenv
+httpx

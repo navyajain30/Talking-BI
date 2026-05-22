@@ -1,0 +1,157 @@
+.main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  position: relative;
+  overflow: hidden;
+  background: var(--bg-primary);
+}
+
+/* ── Orbs ─────────────────────────────── */
+.orbs {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.35;
+  animation: float 8s ease-in-out infinite;
+}
+
+.orb1 {
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, #7C3AED 0%, transparent 70%);
+  top: -200px;
+  left: -200px;
+  animation-delay: 0s;
+  animation-duration: 9s;
+}
+
+.orb2 {
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, #A855F7 0%, transparent 70%);
+  bottom: -150px;
+  right: -100px;
+  animation-delay: -3s;
+  animation-duration: 11s;
+}
+
+.orb3 {
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, #06B6D4 0%, transparent 70%);
+  top: 40%;
+  left: 55%;
+  animation-delay: -6s;
+  animation-duration: 13s;
+}
+
+/* ── Hero ─────────────────────────────── */
+.hero {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  animation: fadeInUp 0.8s ease both;
+}
+
+.iconWrapper {
+  filter: drop-shadow(0 0 32px rgba(124, 58, 237, 0.7));
+  animation: float 6s ease-in-out infinite;
+}
+
+.title {
+  font-size: clamp(48px, 8vw, 80px);
+  font-weight: 900;
+  letter-spacing: -2px;
+  background: linear-gradient(135deg, #F1F0FF 0%, #A855F7 60%, #7C3AED 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+}
+
+.subtitle {
+  font-size: clamp(16px, 2.5vw, 22px);
+  color: var(--text-secondary);
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+.ctaBtn {
+  margin-top: 12px;
+  background: var(--accent-purple);
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  padding: 18px 48px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  box-shadow: 0 0 32px var(--accent-glow), 0 4px 24px rgba(0,0,0,0.4);
+  transition: all 0.25s ease;
+  animation: pulse 2.5s ease-in-out infinite;
+  letter-spacing: 0.5px;
+}
+
+.ctaBtn:hover {
+  background: var(--accent-purple-light);
+  box-shadow: 0 0 50px rgba(124,58,237,0.6), 0 6px 32px rgba(0,0,0,0.5);
+  transform: translateY(-3px) scale(1.03);
+  animation: none;
+}
+
+/* ── Feature Cards ────────────────────── */
+.featuresRow {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: 24px;
+  margin-top: 64px;
+  flex-wrap: wrap;
+  justify-content: center;
+  animation: fadeInUp 0.8s ease 0.3s both;
+}
+
+.featureCard {
+  width: 280px;
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.featureCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 40px var(--accent-glow);
+}
+
+.featureEmoji {
+  font-size: 36px;
+}
+
+.featureTitle {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.featureDesc {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
